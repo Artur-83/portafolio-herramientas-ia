@@ -102,6 +102,5 @@ Prácticas
 - [Mi app lista para internet (Práctica 8)](practica-8/app.py)
 
 ## Mi app en internet
-[¿Qué hay en la foto? · mi Space](https://huggingface.co/spaces/tu-usuario/que-hay-en-la-foto)
-## Mi proyecto
-[Repositorio del equipo A1](https://github.com/Artur-83/portafolio-herramientas-ia) · [Space del proyecto]([https://huggingface.co/spaces/usuario/nombre](https://huggingface.co/spaces/Artueo/que-hay-en-la-foto))
+[¿Qué hay en la foto? · mi Space](https://huggingface.co/spaces/Artueo/que-hay-en-la-foto)
+[Repositorio del equipo A1](https://github.com/Artur-83/portafolio-herramientas-ia) 
