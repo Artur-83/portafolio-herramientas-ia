@@ -1,25 +1,3 @@
-"""
-Extra Parcial II - Demo de 10 componentes de Gradio 6.
-
-Cada pestaña muestra UN componente distinto con una demostración que funciona.
-Los componentes gr.Button y gr.Markdown que aparecen aquí son solo "pegamento"
-para las demos; los 10 componentes evaluados son:
-
-  1. gr.Slider         (entrada)
-  2. gr.Dropdown       (entrada)
-  3. gr.Checkbox       (entrada)
-  4. gr.Radio          (entrada)
-  5. gr.Audio          (entrada y salida)
-  6. gr.Chatbot        (salida)
-  7. gr.Dataframe      (entrada y salida)
-  8. gr.Gallery        (salida)
-  9. gr.BarPlot        (salida)
- 10. gr.File           (entrada y salida)
-
-Ejecutar:
-    pip install -r requirements.txt
-    python app.py
-"""
 
 import os
 import tempfile
